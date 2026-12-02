@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-11-25T10:17:12+03:00",
+  "generatedAt": "2026-12-02T12:21:27+03:00",
   "source": {
     "ref": "HEAD",
-    "commit": "833fcb6"
+    "commit": "f710e55"
   },
-  "date": "2026-11-25",
+  "date": "2026-12-02",
   "highlighted": [
     {
-      "path": "Разработка с ИИ/Безопасность/Senior/1. Безопасность iOS-проекта при работе с агентом",
-      "label": "1. Безопасность iOS-проекта при работе с агентом",
-      "title": "Безопасность iOS-проекта при работе с агентом",
+      "path": "Swift/Многопоточность/Structured Concurrency/Middle/Tasks (deep)/2. Как устроена отмена задачи. ActiveTaskStatus и щиты отмены из Swift 6.4",
+      "label": "2. Как устроена отмена задачи. ActiveTaskStatus и щиты отмены из Swift 6.4",
+      "title": "Как устроена отмена задачи. ActiveTaskStatus и щиты отмены из Swift 6.4",
       "addedIn": {
-        "commit": "833fcb6",
-        "date": "2026-11-25T10:17:12+03:00"
+        "commit": "f710e55",
+        "date": "2026-12-02T12:21:27+03:00"
       }
     }
   ],
   "counts": {
-    "articles": 36,
-    "nodes": 72,
+    "articles": 37,
+    "nodes": 73,
     "sections": {
-      "Swift": 26,
+      "Swift": 27,
       "UI": 5,
       "Разработка с ИИ": 4,
       "Тестирование": 1
     },
     "grades": {
       "Junior": 30,
-      "Middle": 5,
+      "Middle": 6,
       "Senior": 1
     }
   },
@@ -37,9 +37,9 @@
       "svg": "roadmap-dark.svg",
       "theme": "brand",
       "layout": "tree",
-      "width": 3095.65,
+      "width": 3191.8,
       "height": 1028.91,
-      "pngWidth": 6191,
+      "pngWidth": 6384,
       "pngHeight": 2058
     },
     "light": {
@@ -47,9 +47,9 @@
       "svg": "roadmap-light.svg",
       "theme": "brand-light",
       "layout": "tree",
-      "width": 3095.65,
+      "width": 3191.8,
       "height": 1028.91,
-      "pngWidth": 6191,
+      "pngWidth": 6384,
       "pngHeight": 2058
     },
     "telegram": {
