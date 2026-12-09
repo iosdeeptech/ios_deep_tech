@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-02T12:21:27+03:00",
+  "generatedAt": "2026-12-09T10:33:44+03:00",
   "source": {
     "ref": "HEAD",
-    "commit": "f710e55"
+    "commit": "88a8e1e"
   },
-  "date": "2026-12-02",
+  "date": "2026-12-09",
   "highlighted": [
     {
-      "path": "Swift/Многопоточность/Structured Concurrency/Middle/Tasks (deep)/2. Как устроена отмена задачи. ActiveTaskStatus и щиты отмены из Swift 6.4",
-      "label": "2. Как устроена отмена задачи. ActiveTaskStatus и щиты отмены из Swift 6.4",
-      "title": "Как устроена отмена задачи. ActiveTaskStatus и щиты отмены из Swift 6.4",
+      "path": "Swift/Многопоточность/Structured Concurrency/Middle/Sequence/1. Split Continuations. Регистрация работы до обработчиков отмены и приоритета",
+      "label": "1. Split Continuations. Регистрация работы до обработчиков отмены и приоритета",
+      "title": "Split Continuations. Регистрация работы до обработчиков отмены и приоритета",
       "addedIn": {
-        "commit": "f710e55",
-        "date": "2026-12-02T12:21:27+03:00"
+        "commit": "88a8e1e",
+        "date": "2026-12-09T10:33:44+03:00"
       }
     }
   ],
   "counts": {
-    "articles": 37,
-    "nodes": 73,
+    "articles": 38,
+    "nodes": 75,
     "sections": {
-      "Swift": 27,
+      "Swift": 28,
       "UI": 5,
       "Разработка с ИИ": 4,
       "Тестирование": 1
     },
     "grades": {
       "Junior": 30,
-      "Middle": 6,
+      "Middle": 7,
       "Senior": 1
     }
   },
@@ -37,9 +37,9 @@
       "svg": "roadmap-dark.svg",
       "theme": "brand",
       "layout": "tree",
-      "width": 3191.8,
+      "width": 3430.66,
       "height": 1028.91,
-      "pngWidth": 6384,
+      "pngWidth": 6861,
       "pngHeight": 2058
     },
     "light": {
@@ -47,9 +47,9 @@
       "svg": "roadmap-light.svg",
       "theme": "brand-light",
       "layout": "tree",
-      "width": 3191.8,
+      "width": 3430.66,
       "height": 1028.91,
-      "pngWidth": 6384,
+      "pngWidth": 6861,
       "pngHeight": 2058
     },
     "telegram": {
@@ -57,10 +57,10 @@
       "theme": "brand",
       "layout": "stacked",
       "aspect": "4:5",
-      "width": 1300.73,
-      "height": 1625.91,
-      "pngWidth": 2601,
-      "pngHeight": 3252
+      "width": 1504.09,
+      "height": 1880.11,
+      "pngWidth": 3008,
+      "pngHeight": 3760
     }
   },
   "warnings": []
